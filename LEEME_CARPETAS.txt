@@ -1,0 +1,15 @@
+Carpetas ordenadas de GROWTHHACKING 3.0 ACADEMY y migración automática de archivos sueltos.
+
+Academy/
+├─ hackacademy.py y módulos .py ........ el código
+├─ imagenes/ ........................... GIFs, imágenes y tu logo (logo_academia.png)
+├─ audio/
+│  ├─ efectos/ ......................... timbre, SMS, intro, victoria… (.wav)
+│  ├─ voces/ ........................... voces de llamadas (tus .mp3 y la caché de ElevenLabs en voces/el/)
+│  └─ simulaciones/ .................... radio, frecuencias y demás simulaciones de audio
+├─ usuarios/ ........................... partidas guardadas (save_<jugador>.json)
+├─ datos/ .............................. máquinas, flags, configuración y voces elegidas
+│  └─ guias/ ........................... textos de ayuda y archivos de ejemplo
+├─ claves/ ............................. claves de ElevenLabs, Groq y árbitro (solo en tu dispositivo)
+├─ registros/ .......................... error_log.txt y marca de sesión
+└─ web/ ................................ mapa del planeta, perfil, constancias (PDF) y .zip

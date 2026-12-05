@@ -1,0 +1,300 @@
+==============================================================================
+VOCES DE LLAMADAS · GROWTHHACKING 3.0 ACADEMY · para ElevenLabs
+==============================================================================
+Archivo vivo: añade, corrige y versiona. Todo es FICTICIO y de entrenamiento antisfraude.
+
+CÓMO USAR
+  1. Crea cada voz en ElevenLabs (Voice Design) con el texto «PROMPT DE VOZ».
+  2. Genera cada línea con el texto de «DICE». La nota «DIRECCIÓN» es la emoción/ritmo.
+  3. Guarda el audio con el nombre sugerido (ARCHIVO) dentro de la carpeta voz/ del juego (junto a hackacademy.py). Acepta .mp3, .wav, .ogg, .opus y .m4a.
+     Si falta un archivo, el juego simplemente sigue sin esa voz (no se rompe). La voz suena después del timbre, al contestar.
+  4. Anota la versión que te gustó en «VERSIÓN» y los cambios en «NOTAS».
+
+CONSEJOS DE REALISMO
+  · Estabilidad media-baja y exageración media para que suene humano, no locutor.
+  · Añade pausas con «...» y comas; usa «—» para interrupciones.
+  · Llamadas de estafa: ligera compresión telefónica (8 kHz) al exportar con ffmpeg: ffmpeg -i in.mp3 -ar 8000 -ac 1 out.mp3
+  · Las etiquetas entre [corchetes] (modelo v3) son opcionales: [urgente], [susurra], [suspira], [ríe].
+  · Mantén los mensajes cortos: 5-12 segundos por línea.
+
+BANDERA ÉTICA
+  Estas voces simulan estafas SOLO para enseñar a reconocerlas. No se usan voces de personas reales ni se clonan voces ajenas sin su permiso.
+
+------------------------------------------------------------------------------
+LLAMANTE · Nyx · Equipo SOMBRA   (id: nyx · tipo: team · número mostrado: línea cifrada)
+------------------------------------------------------------------------------
+VOZ: Nyx · líder del equipo SOMBRA
+PROMPT DE VOZ: Mujer adulta, 35-40 años, español neutro latino. Voz firme, cálida y serena; ritmo medio, tono de mentora profesional. Sonido de línea cifrada: ligera compresión, sin estática exagerada.
+TONO GENERAL: estable, segura, ligeramente cálida
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [nyx_1]  ARCHIVO: voz/nyx_1.mp3
+  DICE: Recluta, soy Nyx. Te llamo por línea cifrada: Echo vio tráfico raro en ghost01.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [nyx_2]  ARCHIVO: voz/nyx_2.mp3
+  DICE: No hace falta que hagas nada ahora. Sigue con la misión y revisa los mensajes del equipo.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  ARCHIVO COLGAR/CIERRE: voz/nyx_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+------------------------------------------------------------------------------
+LLAMANTE · Byte · Red Team   (id: byte · tipo: team · número mostrado: línea cifrada)
+------------------------------------------------------------------------------
+VOZ: Byte · Red Team
+PROMPT DE VOZ: Hombre joven, 25-30 años, español latino. Voz relajada, irónica, algo traviesa; ritmo un poco rápido; se le nota que disfruta pensar como atacante.
+TONO GENERAL: juguetón, pícaro, seguro de sí
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [byte_1]  ARCHIVO: voz/byte_1.mp3
+  DICE: Soy Byte. Si fueras el atacante, ¿por dónde entrarías? Piénsalo antes de seguir.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [byte_2]  ARCHIVO: voz/byte_2.mp3
+  DICE: Cuando lo tengas claro, ese mismo punto es el que debes proteger.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  ARCHIVO COLGAR/CIERRE: voz/byte_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+------------------------------------------------------------------------------
+LLAMANTE · Echo · Analista   (id: echo · tipo: team · número mostrado: línea cifrada)
+------------------------------------------------------------------------------
+VOZ: Echo · Analista
+PROMPT DE VOZ: Mujer o voz neutra, 28-35 años, español latino. Voz tranquila, pausada y precisa; tono analítico y reflexivo, como quien revisa evidencia.
+TONO GENERAL: calmada, metódica
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [echo_1]  ARCHIVO: voz/echo_1.mp3
+  DICE: Aquí Echo. Anota fuentes y horas de todo lo que encuentres: la evidencia sin contexto no sirve.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [echo_2]  ARCHIVO: voz/echo_2.mp3
+  DICE: Y recuerda: ante una duda, verifica por un segundo canal.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  ARCHIVO COLGAR/CIERRE: voz/echo_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+------------------------------------------------------------------------------
+LLAMANTE · BANCO-DEMO · Seguridad   (id: banco · tipo: scam · número mostrado: +00 555 0192)
+------------------------------------------------------------------------------
+VOZ: Falso banco · vishing
+PROMPT DE VOZ: Hombre adulto, 40 años, español latino. Voz amable pero con prisa fingida; formal, de call center; suena demasiado ensayado.
+TONO GENERAL: cordial, apresurado, presión suave
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [banco_1]  ARCHIVO: voz/banco_1.mp3
+  DICE: Buenos días. Le llamamos del departamento de seguridad de BancoDemo. Detectamos un cargo de 4,800 pesos que no parece suyo.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [banco_2]  ARCHIVO: voz/banco_2.mp3
+  DICE: Para cancelarlo necesito que me confirme el código de seis dígitos que acaba de llegarle por SMS.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Dárselo, suena urgente
+     opción 2 [bien]: Colgar y llamar yo al número oficial de mi tarjeta
+     opción 3 [mal]: Pedirle que se identifique y me llame de vuelta
+
+  ARCHIVO COLGAR/CIERRE: voz/banco_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+------------------------------------------------------------------------------
+LLAMANTE · Soporte técnico   (id: soporte · tipo: scam · número mostrado: +00 555 0147)
+------------------------------------------------------------------------------
+VOZ: Falso soporte técnico
+PROMPT DE VOZ: Hombre 30 años, español latino con ligero acento de call center. Voz segura, condescendiente, habla técnica rápida.
+TONO GENERAL: autoritario, impaciente
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [soporte_1]  ARCHIVO: voz/soporte_1.mp3
+  DICE: Hola, le habla soporte técnico. Su computadora está enviando virus a internet y la vamos a desconectar.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [soporte_2]  ARCHIVO: voz/soporte_2.mp3
+  DICE: Instale esta aplicación de control remoto para que yo la repare ahora mismo.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Instalar la aplicación
+     opción 2 [bien]: Colgar: el soporte no llama por iniciativa propia
+     opción 3 [mal]: Darle mi contraseña para que revise
+
+  ARCHIVO COLGAR/CIERRE: voz/soporte_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+------------------------------------------------------------------------------
+LLAMANTE · Número desconocido   (id: familiar · tipo: scam · número mostrado: +00 555 0166)
+------------------------------------------------------------------------------
+VOZ: Familiar falso (voz clonada)
+PROMPT DE VOZ: Voz joven, 20-28 años, español latino. Asustada, entrecortada, con ruido de fondo de calle; respira rápido.
+TONO GENERAL: angustiado, urgente, voz quebrada
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [familiar_1]  ARCHIVO: voz/familiar_1.mp3
+  DICE: ¡Hola, soy yo! Tuve un accidente y estoy muy asustado… Necesito que me transfieras 12,000 ahora mismo. No le digas a nadie.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [familiar_2]  ARCHIVO: voz/familiar_2.mp3
+  DICE: Por favor, es urgente, no tengo tiempo de explicar. La voz se oye rara porque me duele la cara.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Transferir de inmediato
+     opción 2 [bien]: Colgar y llamar al número que ya tengo de esa persona
+     opción 3 [bien]: Preguntar la palabra clave que acordamos en la familia
+
+  ARCHIVO COLGAR/CIERRE: voz/familiar_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+------------------------------------------------------------------------------
+LLAMANTE · Promociones   (id: premio · tipo: scam · número mostrado: +00 555 0121)
+------------------------------------------------------------------------------
+VOZ: Falso premio
+PROMPT DE VOZ: Mujer 30 años, español latino. Muy animada, vendedora; sonrisa audible; música ligera de fondo opcional.
+TONO GENERAL: eufórica, insistente
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [premio_1]  ARCHIVO: voz/premio_1.mp3
+  DICE: ¡Felicidades! Ganó un viaje todo pagado. Solo debe cubrir los gastos de envío del premio.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [premio_2]  ARCHIVO: voz/premio_2.mp3
+  DICE: Compre tarjetas regalo por 3,000 y léame los códigos para registrar su premio.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Comprar las tarjetas y leerle los códigos
+     opción 2 [bien]: Colgar: un premio real nunca pide pagar antes
+     opción 3 [mal]: Pedirle su dirección y su nombre completo
+
+  ARCHIVO COLGAR/CIERRE: voz/premio_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+==============================================================================
+LLAMADAS DE ADVERSARIOS (se disparan al cerrar casos de la Casa de Recompensas)
+==============================================================================
+
+(se activa al cerrar el caso 119)
+------------------------------------------------------------------------------
+LLAMANTE · SIRENA · Operadora falsa   (id: sirena1 · tipo: scam · número mostrado: número oculto)
+------------------------------------------------------------------------------
+VOZ: SIRENA · falsa operadora
+PROMPT DE VOZ: Mujer 30-35 años, español latino. Voz suave, profesional, un poco robótica y demasiado paciente.
+TONO GENERAL: tranquilizadora, falsa amabilidad
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [sirena1_1]  ARCHIVO: voz/sirena1_1.mp3
+  DICE: Buenas tardes, le llamamos de su operadora. Hemos recibido una solicitud de cambio de SIM a su nombre y debemos cancelarla.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [sirena1_2]  ARCHIVO: voz/sirena1_2.mp3
+  DICE: Para cancelarla, confírmeme su PIN y el código que le va a llegar ahora por SMS.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Darle el PIN y el código
+     opción 2 [bien]: Colgar y llamar al número oficial de mi operadora
+     opción 3 [mal]: Decirle que me llame mañana
+
+  ARCHIVO COLGAR/CIERRE: voz/sirena1_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+(se activa al cerrar el caso 120)
+------------------------------------------------------------------------------
+LLAMANTE · SIRENA · «Director»   (id: sirena2 · tipo: scam · número mostrado: número desconocido)
+------------------------------------------------------------------------------
+VOZ: SIRENA · falso director
+PROMPT DE VOZ: Hombre 50 años, español latino. Voz grave y autoritaria; mala cobertura (ligeras interrupciones); suena apurado y secreto.
+TONO GENERAL: autoritario, urgente, confidencial
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [sirena2_1]  ARCHIVO: voz/sirena2_1.mp3
+  DICE: Soy yo, el director. Necesito una transferencia urgente a un proveedor nuevo. Es confidencial, no lo hables con nadie.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [sirena2_2]  ARCHIVO: voz/sirena2_2.mp3
+  DICE: La voz se oye rara por el mal móvil. Hazlo ahora o perdemos el contrato.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Hacer la transferencia
+     opción 2 [bien]: Devolver la llamada al número registrado del director
+     opción 3 [bien]: Pedir una palabra de verificación acordada
+
+  ARCHIVO COLGAR/CIERRE: voz/sirena2_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+(se activa al cerrar el caso 122)
+------------------------------------------------------------------------------
+LLAMANTE · SIRENA   (id: sirena4 · tipo: scam · número mostrado: número oculto)
+------------------------------------------------------------------------------
+VOZ: SIRENA · la adversaria
+PROMPT DE VOZ: Mujer 30-40 años, español latino. Voz baja, hipnótica, burlona; sonríe al amenazar; nunca grita.
+TONO GENERAL: fría, sarcástica, amenazante en voz baja
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [sirena4_1]  ARCHIVO: voz/sirena4_1.mp3
+  DICE: Veo que estás cerrando mis casos. Mala idea. Si no me das tu código de verificación, bloquearé tus cuentas.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [sirena4_2]  ARCHIVO: voz/sirena4_2.mp3
+  DICE: Solo dime los seis dígitos que acaban de llegarte y todo queda en paz.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Dárselos para evitar problemas
+     opción 2 [bien]: Colgar, guardar el número y reportarlo
+     opción 3 [mal]: Contestar con otra amenaza
+
+  ARCHIVO COLGAR/CIERRE: voz/sirena4_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+(se activa al cerrar el caso 129)
+------------------------------------------------------------------------------
+LLAMANTE · Paquetería · Aduana   (id: clon3 · tipo: scam · número mostrado: +00 555 0177)
+------------------------------------------------------------------------------
+VOZ: CLONADOR · falsa aduana
+PROMPT DE VOZ: Hombre 35 años, español latino. Voz neutra de ventanilla, seria y monótona, con prisa burocrática.
+TONO GENERAL: oficial, seco, amenazante suave
+VERSIÓN DE VOZ ELEGIDA: 
+
+  [clon3_1]  ARCHIVO: voz/clon3_1.mp3
+  DICE: Su pedido está retenido en aduana. Para liberarlo confirme el número de su tarjeta y el código de seguridad.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+
+  [clon3_2]  ARCHIVO: voz/clon3_2.mp3
+  DICE: Si no lo confirma ahora, el paquete se devolverá y se cobrará una multa.
+  DIRECCIÓN: 
+  VERSIÓN / NOTAS: 
+  (el jugador elige; opcional: voz de reacción tras la respuesta)
+     opción 1 [mal]: Darle los datos de la tarjeta
+     opción 2 [bien]: Colgar y consultar el envío en la web oficial
+     opción 3 [mal]: Darle solo el número, sin el código
+
+  ARCHIVO COLGAR/CIERRE: voz/clon3_fin.mp3 · DICE: (opcional, p. ej. «Clic» o un tono de llamada terminada)
+
+==============================================================================
+LÍNEAS EXTRA DEL JUEGO (opcionales)
+==============================================================================
+
+Mensaje de Nyx al empezar un acto (llamada dinámica): «Recluta, nuevo capítulo: «<título del acto>». <primera línea de la introducción>»
+  ARCHIVO: voz/nyx_acto_<n>_1.mp3   VERSIÓN / NOTAS: 
+
+Tono de timbre: ring.wav · SMS: sms.wav · mensaje: msg.wav · colgar: hangup.wav (ya generados por el juego)
+
+==============================================================================
+IDEAS PARA MEJORAR (añade aquí)
+==============================================================================
+  · Voz distinta por adversario (KRAKEN, TOPO, ARANEA, CLONADOR, BAZAR).
+  · Ruido ambiente: oficina, calle, call center.
+  · Frases de relleno naturales («eh...», «mire...», «un segundo»).
+  · Variantes del mismo guion (2 por llamada) para que no se repita.
+  · Versión en otro acento (rioplatense, castellano) como opción de idioma.
+

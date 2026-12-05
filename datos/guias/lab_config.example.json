@@ -1,0 +1,9 @@
+{
+  "mode": "sim",
+  "allow_cidrs": ["192.168.56.0/24", "100.64.0.0/10"],
+  "timeout": 15,
+  "hosts": {
+    "web01": {"addr": "192.168.56.101", "user": "student", "key": "~/.ssh/academy_lab", "port": 22, "flag_id": "real_web01"},
+    "db01":  {"addr": "192.168.56.102", "user": "student", "key": "~/.ssh/academy_lab", "port": 22, "flag_id": "real_db01"}
+  }
+}

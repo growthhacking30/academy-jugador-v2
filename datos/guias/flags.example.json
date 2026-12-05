@@ -1,0 +1,4 @@
+{
+  "real_web01": {"flag": "FLAG{cambia-esto-por-la-flag-de-tu-maquina}", "pts": 150, "title": "web01 (mi máquina de laboratorio)"},
+  "real_db01":  {"flag": "FLAG{otra-flag-secreta}", "pts": 200, "title": "db01 (mi máquina de laboratorio)"}
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "real_web01",
+  "title": "web01 · servidor web de laboratorio",
+  "tipo": "Linux · Web",
+  "dificultad": "fácil",
+  "pts": 150,
+  "setup": [
+   "VM Debian/Ubuntu en VirtualBox con red host-only (192.168.56.0/24).",
+   "Instala Apache + PHP (apt install apache2 php) y una app con fallos (p. ej. DVWA)."
+  ],
+  "objetivo": "Encuentra un fallo web, consigue ejecución de comandos y lee la flag.",
+  "donde": "/var/www/flag.txt",
+  "pistas": [
+   "Empieza con nmap -sV y revisa la web.",
+   "Busca subida de archivos, LFI o inyección de comandos."
+  ],
+  "sha256": "b2e9e27627cf5e98e6762db0f9fa90e0a7200a66a96c2b281db5973531885801"
+ },
+ {
+  "id": "real_db01",
+  "title": "db01 · base de datos con credenciales débiles",
+  "tipo": "Linux · BBDD",
+  "dificultad": "media",
+  "pts": 200,
+  "setup": [
+   "VM Debian/Ubuntu host-only con MariaDB (apt install mariadb-server).",
+   "Crea un usuario con contraseña débil y deja el puerto 3306 expuesto."
+  ],
+  "objetivo": "Accede a la base de datos y encuentra la flag en la base secretos.",
+  "donde": "base secretos, tabla t (columna clave)",
+  "pistas": [
+   "nmap -p 3306 y prueba credenciales por defecto con hydra (solo en tu lab).",
+   "Cuando entres: SHOW DATABASES; USE secretos;"
+  ],
+  "sha256": "ea5ef27912b00c2be6fda4ccfc7b2c005dc7b0241a6d744597218d06fac42934"
+ },
+ {
+  "id": "real_meta2",
+  "title": "Metasploitable 2 · clásico de entrenamiento",
+  "tipo": "Linux · Servicios",
+  "dificultad": "media",
+  "pts": 250,
+  "setup": [
+   "Descarga Metasploitable 2 (Rapid7) y arráncala en VirtualBox con red host-only.",
+   "Nunca la expongas a internet: es vulnerable a propósito."
+  ],
+  "objetivo": "Enumera servicios, entra en el sistema y escala a root para leer la flag.",
+  "donde": "/root/flag.txt",
+  "pistas": [
+   "nmap -sV -p- te enseña muchos servicios viejos.",
+   "Cada servicio viejo suele tener un exploit público conocido."
+  ],
+  "sha256": "d1aa81126bf36da403af003f529831f0b7c3a6dd22648f663f60d13dda837343"
+ },
+ {
+  "id": "real_dvwa",
+  "title": "DVWA · aplicación web vulnerable (Docker)",
+  "tipo": "Web",
+  "dificultad": "fácil",
+  "pts": 150,
+  "setup": [
+   "Con Docker: docker run --rm -d -p 8080:80 --name dvwa vulnerables/web-dvwa",
+   "Entra en http://localhost:8080 (admin / password) y crea la base de datos."
+  ],
+  "objetivo": "Explota la inyección de archivos / comandos y lee la flag del servidor.",
+  "donde": "/var/www/html/flag.txt (dentro del contenedor)",
+  "pistas": [
+   "Pon el nivel de seguridad en «low» para empezar.",
+   "Prueba File Inclusion y Command Injection."
+  ],
+  "sha256": "1ac7cb10aeb509560aa9a560d8aea2652c4280ba825debe591a21c3eeed8c8e3"
+ },
+ {
+  "id": "real_juice",
+  "title": "OWASP Juice Shop · tienda vulnerable (Docker)",
+  "tipo": "Web · JS",
+  "dificultad": "media",
+  "pts": 180,
+  "setup": [
+   "Con Docker: docker run --rm -d -p 3000:3000 --name juice bkimminich/juice-shop",
+   "Entra en http://localhost:3000."
+  ],
+  "objetivo": "Descubre el directorio expuesto /ftp y descarga la flag.",
+  "donde": "/juice-shop/ftp/flag.txt",
+  "pistas": [
+   "Los directorios olvidados suelen aparecer en robots.txt o probando rutas.",
+   "Mira qué archivos permite listar /ftp."
+  ],
+  "sha256": "1bb61a2c3f33d658a48cbcf077d102fa0352ed918a3287042d1992a010c64433"
+ },
+ {
+  "id": "real_vulnhub",
+  "title": "VulnHub · máquina estilo OSCP (Kioptrix / Basic Pentesting)",
+  "tipo": "Linux · Boot2Root",
+  "dificultad": "difícil",
+  "pts": 300,
+  "setup": [
+   "Descarga una VM de vulnhub.com (p. ej. Basic Pentesting 1 o Kioptrix Level 1) y arráncala en host-only.",
+   "Sigue las reglas de cada reto: solo en tu red aislada."
+  ],
+  "objetivo": "Haz reconocimiento, obtén acceso inicial y escala privilegios hasta root.",
+  "donde": "/root/flag.txt",
+  "pistas": [
+   "Documenta cada paso (cadena de ataque).",
+   "No te quedes con el primer acceso: busca escalar."
+  ],
+  "sha256": "8d311331778881010867f8e61603cf39555cce0b51c698da7363edb289560019"
+ },
+ {
+  "id": "real_adlab",
+  "title": "AD Lab · dominio Windows (Active Directory)",
+  "tipo": "Windows · AD",
+  "dificultad": "difícil",
+  "pts": 400,
+  "setup": [
+   "Montaje: Windows Server de evaluación (Microsoft) + un cliente en VirtualBox host-only, o proyecto GOAD.",
+   "Crea un dominio de laboratorio con usuarios y contraseñas débiles."
+  ],
+  "objetivo": "Enumera el dominio, consigue credenciales y accede al controlador de dominio para leer la flag.",
+  "donde": "C:\\Users\\Administrator\\Desktop\\flag.txt",
+  "pistas": [
+   "Enumera SMB/LDAP, busca cuentas con contraseñas débiles o Kerberoasting.",
+   "Piensa en movimiento lateral antes que en fuerza bruta."
+  ],
+  "sha256": "ca9e7f1e6cf6b27b1c4fb08b8f4db9f81d19fb98c08a0195fd0ab2f63c712e16"
+ },
+ {
+  "id": "real_pi",
+  "title": "Raspberry Pi · SSH débil (IoT de laboratorio)",
+  "tipo": "Linux · IoT",
+  "dificultad": "fácil",
+  "pts": 200,
+  "setup": [
+   "Una Raspberry Pi (o una VM Raspberry Pi OS) solo en tu red de pruebas.",
+   "Deja SSH activo con una contraseña débil que tú conozcas."
+  ],
+  "objetivo": "Encuentra el dispositivo en la red, accede por SSH y lee la flag.",
+  "donde": "/home/pi/flag.txt",
+  "pistas": [
+   "nmap -sn para ver qué hay en la red.",
+   "Recuerda que luego debes CAMBIAR la contraseña y endurecer el equipo (parte defensiva)."
+  ],
+  "sha256": "7fdff9728d49680e2f21efda4a0f8bb950efac548042e274a18a1c8485920fbf"
+ }
+]

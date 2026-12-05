@@ -1,0 +1,12 @@
+# GROWTHHACKING 3.0 ACADEMY · requisitos
+# Python 3.10 o superior (probado con 3.13). Todo lo siguiente es OPCIONAL; el juego arranca solo con la librería estándar.
+requests>=2.31        # conexión al árbitro más robusta (si falta usa urllib)
+Pillow>=10.0          # imágenes del perfil, constancias y mapa
+edge-tts>=6.1         # voz gratuita de respaldo (si no usas ElevenLabs)
+# Android / Termux (se instalan con pkg, no con pip):
+#   pkg install python termux-api ffmpeg mpv
+#   + la app «Termux:API» desde F-Droid
+# Linux / Parrot OS:
+#   sudo apt install python3 python3-pip ffmpeg mpv
+# Servicios opcionales (cada jugador pone SU propia clave en Claves, tecla K):
+#   ElevenLabs (voces) · Groq y OpenRouter (IA) · Telegram (bot del Padrino) · Tailscale (partidas en equipo)

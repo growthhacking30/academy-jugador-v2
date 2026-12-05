@@ -1,0 +1,557 @@
+{
+ "banco_c58dd415d19189e2.wav": {
+  "voz": "banco",
+  "efecto": "callcenter",
+  "texto": "Buenos días. Le llamamos del departamento de seguridad de BancoDemo. Detectamos un cargo de cuatro mil ochocientos pesos que no parece suyo."
+ },
+ "banco_2d84be1085be5c3e.wav": {
+  "voz": "banco",
+  "efecto": "callcenter",
+  "texto": "Para cancelarlo necesito que me confirme el código de seis dígitos que acaba de llegarle por ese eme ese."
+ },
+ "soporte_9ba1d4c5038eee90.wav": {
+  "voz": "soporte",
+  "efecto": "callcenter",
+  "texto": "Hola, le habla soporte técnico. Su computadora está enviando virus a internet y la vamos a desconectar."
+ },
+ "soporte_05b0fc15e8a38b13.wav": {
+  "voz": "soporte",
+  "efecto": "callcenter",
+  "texto": "Instale esta aplicación de control remoto para que yo la repare ahora mismo."
+ },
+ "familiar_ef0231147e955c50.wav": {
+  "voz": "familiar",
+  "efecto": "cell",
+  "texto": "¡Hola, soy yo! Tuve un accidente y estoy muy asustado… Necesito que me transfieras doce mil ahora mismo. No le digas a nadie."
+ },
+ "familiar_81904dba4c864bb7.wav": {
+  "voz": "familiar",
+  "efecto": "cell",
+  "texto": "Por favor, es urgente, no tengo tiempo de explicar. La voz se oye rara porque me duele la cara."
+ },
+ "premio_72e612bccc16616b.wav": {
+  "voz": "premio",
+  "efecto": "callcenter",
+  "texto": "¡Felicidades! Ganó un viaje todo pagado. Solo debe cubrir los gastos de envío del premio."
+ },
+ "premio_6258144fd57d2d6e.wav": {
+  "voz": "premio",
+  "efecto": "callcenter",
+  "texto": "Compre tarjetas regalo por tres mil y léame los códigos para registrar su premio."
+ },
+ "nyx_a24187e4cecacb05.wav": {
+  "voz": "nyx",
+  "efecto": "phone",
+  "texto": "Recluta, soy Nyx. Te llamo por línea cifrada: Echo vio tráfico raro en ghost cero uno."
+ },
+ "nyx_b8cf85c13ba62c2f.wav": {
+  "voz": "nyx",
+  "efecto": "phone",
+  "texto": "No hace falta que hagas nada ahora. Sigue con la misión y revisa los mensajes del equipo."
+ },
+ "nyx_90a7339b768fdebd.wav": {
+  "voz": "nyx",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: En medio del caos también hay oportunidad."
+ },
+ "byte_d1d6d95752fd223e.wav": {
+  "voz": "byte",
+  "efecto": "phone",
+  "texto": "Soy Byte. Si fueras el atacante, ¿por dónde entrarías? Piénsalo antes de seguir."
+ },
+ "byte_1420ce048f5b4311.wav": {
+  "voz": "byte",
+  "efecto": "phone",
+  "texto": "Cuando lo tengas claro, ese mismo punto es el que debes proteger."
+ },
+ "byte_0618bc8c632d5549.wav": {
+  "voz": "byte",
+  "efecto": "phone",
+  "texto": "Como enseña el Código Bushido: Gi, Rectitud: toma la decisión correcta, no la más cómoda, sobre todo cuando nadie te está mirando."
+ },
+ "echo_a3967ac50bbba6a9.wav": {
+  "voz": "echo",
+  "efecto": "phone",
+  "texto": "Aquí Echo. Anota fuentes y horas de todo lo que encuentres: la evidencia sin contexto no sirve."
+ },
+ "echo_67c2e732c4ff1c8c.wav": {
+  "voz": "echo",
+  "efecto": "phone",
+  "texto": "Y recuerda: ante una duda, verifica por un segundo canal."
+ },
+ "echo_aafa8c30be099371.wav": {
+  "voz": "echo",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: Sé extremadamente sutil, hasta no tener forma; sé extremadamente misterioso, hasta no tener sonido."
+ },
+ "luz_6bf167a033c2a498.wav": {
+  "voz": "luz",
+  "efecto": "cell",
+  "texto": "Buenas tardes, eh... le habla Ramírez, del departamento de cobranza de LuzNorte. Mire, tenemos un adeudo en su servicio por tres mil cuatrocientos cincuenta pesos."
+ },
+ "luz_1cc49e977e424a11.wav": {
+  "voz": "luz",
+  "efecto": "cell",
+  "texto": "Es que el sistema ya lo marca en rojo. Si no se regulariza hoy antes de las cinco, mi compañero pasa a cortar la luz. Yo se lo puedo cobrar ahorita, aquí por teléfono."
+ },
+ "luz_698da360f76f1ad6.wav": {
+  "voz": "luz",
+  "efecto": "cell",
+  "texto": "Oiga, no se complique. Deme los dieciséis dígitos de la tarjeta y el código de atrás, y en un minuto queda todo arreglado."
+ },
+ "hacienda_0df90c3df8161c4c.wav": {
+  "voz": "hacienda",
+  "efecto": "callcenter",
+  "texto": "Este es un aviso del Servicio de Impuestos. Se ha detectado una inconsistencia en su declaración por doce mil ochocientos pesos y existe una demanda en su contra."
+ },
+ "hacienda_181fa5b74dd24973.wav": {
+  "voz": "hacienda",
+  "efecto": "callcenter",
+  "texto": "Para evitar el embargo debe liquidar hoy mismo. Le voy a transferir con el licenciado Salinas, no cuelgue, por favor."
+ },
+ "hacienda_db7b54e59587f4fd.wav": {
+  "voz": "hacienda",
+  "efecto": "callcenter",
+  "texto": "Mire, licenciado Salinas al habla. Puedo hacer un descuento del cuarenta por ciento si paga ahora con tarjetas de regalo de una tienda. Tome nota del procedimiento."
+ },
+ "accidente_f9f0bc1c38508c02.wav": {
+  "voz": "accidente",
+  "efecto": "street",
+  "texto": "¿Bueno? ¿Hablo con el familiar de Daniel? Le llamo del hospital general, hubo un accidente, él está estable pero necesitamos autorización."
+ },
+ "accidente_b7bdd2727370f860.wav": {
+  "voz": "accidente",
+  "efecto": "street",
+  "texto": "Necesitamos un anticipo de veinticinco mil pesos para ingresarlo a quirófano. Por favor, hágalo por transferencia ahorita, cada minuto cuenta."
+ },
+ "accidente_e5218bf2fa30309f.wav": {
+  "voz": "accidente",
+  "efecto": "street",
+  "texto": "Señor, no le puedo pasar con él, está en estudios. Solo dígame: ¿hace la transferencia, sí o no?"
+ },
+ "repartidor_6c9c5b05faadae8e.wav": {
+  "voz": "repartidor",
+  "efecto": "street",
+  "texto": "Hola, buenas, soy el repartidor. Estoy afuera de la dirección y no encuentro el domicilio. ¿Me confirma su calle y número?"
+ },
+ "repartidor_e02c98d6dc30a2c8.wav": {
+  "voz": "repartidor",
+  "efecto": "street",
+  "texto": "Ah, ya veo. Mire, el sistema me pide un código de seis números que le acaba de llegar por mensaje. Me lo da y le dejo el paquete."
+ },
+ "inversion_9e0e52c8e805ed96.wav": {
+  "voz": "inversion",
+  "efecto": "callcenter",
+  "texto": "Buenas tardes. Le llamo de una plataforma de inversión. Tenemos un grupo cerrado que está generando treinta por ciento mensual con criptomonedas, garantizado."
+ },
+ "inversion_66f7591fe123ffa8.wav": {
+  "voz": "inversion",
+  "efecto": "callcenter",
+  "texto": "Solo quedan tres lugares. Con cinco mil pesos hoy, el mes que viene tiene seis mil quinientos. Mi cliente de ayer ya retiró el doble, le mando capturas por WhatsApp."
+ },
+ "amigo_bfdd2bcdd14abb43.wav": {
+  "voz": "amigo",
+  "efecto": "cell",
+  "texto": "Oye, qué onda, perdona la molestia, soy Luis. Mira, me llegó por error un código de seis números a mi cel, creo que era tuyo, ¿me lo pasas?"
+ },
+ "amigo_5230439c8a09aeb1.wav": {
+  "voz": "amigo",
+  "efecto": "cell",
+  "texto": "Es que estoy intentando entrar a mi cuenta y se mezcló con tu número. Anda, pásamelo rápido, no tardo."
+ },
+ "empleo_8de83bc9128b53a2.wav": {
+  "voz": "empleo",
+  "efecto": "callcenter",
+  "texto": "Buenas tardes. Vimos su perfil y está preseleccionado para un puesto de atención en casa, dieciocho mil quinientos al mes y prestaciones."
+ },
+ "empleo_5a0a7b34b7d9bcdb.wav": {
+  "voz": "empleo",
+  "efecto": "callcenter",
+  "texto": "Solo necesitamos depositar un anticipo de uniforme y capacitación por mil quinientos pesos, se le reembolsa en su primera quincena."
+ },
+ "padrino_5c5a29c0e77a5031.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Buenos días, samurai. Le habla El Padrino. Permítame darle la más cordial bienvenida a GrowthHacking tres punto cero, la academia donde el conocimiento se gana con disciplina y con honor."
+ },
+ "padrino_080c89be2b823f24.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Usted ha elegido el camino del Sombrero Blanco: el del defensor autorizado. Proteger lo que otros construyen es un oficio noble. Le deseo un buen camino y el mayor de los éxitos en su proyecto."
+ },
+ "padrino_5b321c63fbcf755a.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Quiero que sepa que no caminará solo. Yo soy el Padrino, y seré quien le ayude en cada tramo de su camino. Cuando dude, llámeme; cuando tropiece, aquí estaré para tenderle la mano."
+ },
+ "padrino_6b45fb7f99992868.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseñó Sun Tzu en El arte de la guerra: Conoce a tu enemigo y conócete a ti mismo, y en cien batallas no correrás peligro. Que tenga un excelente camino, samurai. Hasta pronto."
+ },
+ "padrino_7b7c465c35352eb4.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Usted ha elegido el camino del Sombrero Negro: pensar como el adversario, siempre dentro del laboratorio y con permiso, para cerrar las puertas antes de que otros las encuentren. Le deseo un buen camino y un proyecto que dé frutos."
+ },
+ "padrino_1c7e3901424897a4.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseñó Sun Tzu en El arte de la guerra: Que tu plan sea oscuro e impenetrable como la noche, y cuando te muevas, cae como el rayo. Que tenga un excelente camino, samurai. Hasta pronto."
+ },
+ "padrino_f6a89f80defb8dd8.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Usted ha elegido el camino del Sombrero Gris: el del investigador que transita entre dos mundos con criterio propio y ética firme. Le deseo un buen camino y que su proyecto le haga honor."
+ },
+ "padrino_a1822ce43e3e4e79.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseñó Sun Tzu en El arte de la guerra: La suprema excelencia no consiste en ganar cien batallas, sino en vencer al enemigo sin combatir. Que tenga un excelente camino, samurai. Hasta pronto."
+ },
+ "sirena1_9f17648081794b21.wav": {
+  "voz": "sirena1",
+  "efecto": "cell",
+  "texto": "Buenas tardes, le llamamos de su operadora. Hemos recibido una solicitud de cambio de SIM a su nombre y debemos cancelarla."
+ },
+ "sirena1_bc715eb6c9b5dfe1.wav": {
+  "voz": "sirena1",
+  "efecto": "cell",
+  "texto": "Para cancelarla, confírmeme su pin y el código que le va a llegar ahora por ese eme ese."
+ },
+ "sirena2_31ec067e75d92d60.wav": {
+  "voz": "sirena2",
+  "efecto": "cell",
+  "texto": "Soy yo, el director. Necesito una transferencia urgente a un proveedor nuevo. Es confidencial, no lo hables con nadie."
+ },
+ "sirena2_c43bb5fe0bcda278.wav": {
+  "voz": "sirena2",
+  "efecto": "cell",
+  "texto": "La voz se oye rara por el mal móvil. Hazlo ahora o perdemos el contrato."
+ },
+ "sirena4_25d68a10a83bcba9.wav": {
+  "voz": "sirena4",
+  "efecto": "cell",
+  "texto": "Veo que estás cerrando mis casos. Mala idea. Si no me das tu código de verificación, bloquearé tus cuentas."
+ },
+ "sirena4_f1b91b844fc64d1d.wav": {
+  "voz": "sirena4",
+  "efecto": "cell",
+  "texto": "Solo dime los seis dígitos que acaban de llegarte y todo queda en paz."
+ },
+ "clon3_2db19143db5c3fac.wav": {
+  "voz": "clon3",
+  "efecto": "clone",
+  "texto": "Su pedido está retenido en aduana. Para liberarlo confirme el número de su tarjeta y el código de seguridad."
+ },
+ "clon3_e329a6829b26b6b5.wav": {
+  "voz": "clon3",
+  "efecto": "clone",
+  "texto": "Si no lo confirma ahora, el paquete se devolverá y se cobrará una multa."
+ },
+ "padrino_9360f165b71ad324.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Mis felicitaciones, samurai. Ha concluido el acto . Un caballero sabe reconocer el esfuerzo, y el suyo ha sido ejemplar."
+ },
+ "padrino_9086494d701fb231.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "No se confíe: lo mejor aún está por venir. Descanse, afile la mente y regrese cuando esté listo. Aquí estaré."
+ },
+ "padrino_25fd039be9cfac09.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseña el Código Bushido: Rei, Respeto: respeta el alcance que te dieron, incluso cuando el hallazgo tienta a ir más lejos."
+ },
+ "padrino_9906d3b695a9734f.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "samurai, permítame un instante. Ya suma cero niveles resueltos. La constancia, más que el talento, es lo que distingue a los grandes."
+ },
+ "padrino_4bc96404045636dc.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Repase lo aprendido antes de avanzar: el conocimiento que no se repasa, se oxida."
+ },
+ "padrino_ecf590ab47695e26.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseña el Código Bushido: Jin, Benevolencia: protege a quien depende de tu sistema; esa es la razón de ser de la ciberseguridad."
+ },
+ "padrino_1425eb2028be9b8c.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Una llamada breve, samurai: cero niveles superados. Veo disciplina en su camino y eso me complace profundamente."
+ },
+ "padrino_185c66d90bb99380.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Siga con paso firme y mente serena."
+ },
+ "padrino_3f51fcd44033ee2a.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: Quien no conoce al enemigo ni se conoce a sí mismo, perderá todas las batallas."
+ },
+ "padrino_194a569eec9b63a9.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Es un honor informarle, samurai, que ha ascendido al rango de . Lo ha ganado a pulso."
+ },
+ "padrino_7a3d10ce52cfd67f.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Que el título no le nuble el juicio: el verdadero profesional sigue aprendiendo cada día."
+ },
+ "padrino_9743558ca3ff0ea8.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: Que tu plan sea oscuro e impenetrable como la noche, y cuando te muevas, cae como el rayo."
+ },
+ "padrino_e55389976b49bd2d.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "samurai, ha completado su ruta entera. Pocos llegan hasta aquí con honor, y estoy orgulloso de usted."
+ },
+ "padrino_22c334e2ab906054.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Sus constancias y su diploma lo esperan en el perfil. Lleve lo aprendido a su proyecto y haga el bien con ello."
+ },
+ "padrino_12076f55cf866f9b.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: Lo supremo es atacar la estrategia del enemigo; lo peor, asediar sus ciudades."
+ },
+ "padrino_00fc8d04777c1aba.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Buenos días, samurai. Me alegra volver a saludarle; el camino lo esperaba."
+ },
+ "padrino_8817d141cb8cc85d.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Retome donde lo dejó: un paso al día vale más que cien intenciones."
+ },
+ "padrino_74cb9c5c87c3bee5.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: Toda la guerra se basa en el engaño."
+ },
+ "padrino_0acf5faf43b2203a.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "samurai, interrumpo con algo serio: su equipo lleva señales de estar comprometido, y peor, rastreado. No es una alarma menor."
+ },
+ "padrino_c9b767fe7d22dd4d.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Es hora de cambiar de teléfono y de chip. Vaya al simulador de celular y use la opción de cambiar de dispositivo ahora mismo."
+ },
+ "padrino_917e64b9c079b759.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Mientras tanto, no inicie sesión en nada sensible desde este equipo. Llámeme con la C si necesita que lo guíe paso a paso."
+ },
+ "padrino_b22e09206157aaa6.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: La suprema excelencia no consiste en ganar cien batallas, sino en vencer al enemigo sin combatir."
+ },
+ "padrino_5b0ed30158bb04c3.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Un consejo de su Padrino, samurai: documente cada paso que dé. Lo que no se registra, no se puede defender ni repetir."
+ },
+ "padrino_5a7b72be0047eaa3.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseña el Código Bushido: Meiyo, Honor: tu honor como profesional se mide por lo que haces cuando nadie audita tu trabajo."
+ },
+ "padrino_a1032a02d3c639e3.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Permítame una enseñanza, samurai: pida siempre autorización por escrito antes de probar cualquier sistema. El honor de un profesional empieza ahí."
+ },
+ "padrino_162fa1187bb24f26.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseña el Código Bushido: Yu, Valor: el verdadero valor del analista es reportar el error propio con la misma firmeza que el ajeno."
+ },
+ "padrino_3f07be7524818829.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Escuche a su Padrino, samurai: cuando una prisa le apremie a actuar, deténgase un instante. La urgencia es el arma favorita del engaño."
+ },
+ "padrino_a708683d66f878c7.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como enseña el Código Bushido: Chugi, Lealtad: sé leal al equipo y a la verdad, no a la versión que más te convenga."
+ },
+ "padrino_3ee5b8076df588c7.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Le sugiero, samurai, que enseñe a otro lo que aprendió hoy. Quien enseña, aprende dos veces."
+ },
+ "padrino_daab20f8aabe6d24.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: La velocidad es la esencia de la guerra."
+ },
+ "padrino_9dfb3338978a5b3d.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Recuerde, samurai: la ciberseguridad no es un destino, es un hábito. Cuide sus contraseñas como cuida sus llaves."
+ },
+ "padrino_0e78aa4ea9f24cf6.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: Si conoces el terreno y conoces el cielo, tu victoria será completa."
+ },
+ "padrino_dcc9ddac168b1873.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "samurai, ha completado los tres caminos. Hoy no le llamo como maestro, sino como un amigo orgulloso de lo que ha logrado."
+ },
+ "padrino_0beaa3a07f39a960.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Escúcheme bien: el mundo de la ciberseguridad ha cambiado. Ya no basta con dominar la terminal y los fundamentos que aquí aprendió."
+ },
+ "padrino_2784adfb26bfed07.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Tener las bases sólidas de ciberseguridad y saber usar la inteligencia artificial a su favor: esa es la nueva era, samurai. Quien una ambas cosas, va siempre un paso adelante."
+ },
+ "padrino_0f256d1c76612e07.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Le he dejado un último nivel secreto, el epílogo: instalará su propio modelo de i a en su teléfono, sin internet, y construirá su primer RAG con lo aprendido. Búsquelo en el panel de niveles."
+ },
+ "padrino_709600ec7239692a.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Y antes de colgar, una recomendación de su Padrino: tome el curso gratuito Introduction to Cybersecurity de Cisco Networking Academy, certificado y sin costo."
+ },
+ "padrino_7ee1e953142322e4.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "También hay otros caminos certificados sin pagar un centavo: Google Cybersecurity en Coursera (con ayuda financiera disponible), ISC dos Certified in Cybersecurity con examen gratuito, y TryHackMe para seguir practicando lo que aquí empezó."
+ },
+ "padrino_570f8143de93c339.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Siga aprendiendo siempre, samurai. El día que deje de hacerlo, es el día que el adversario le alcanza. Ha sido un honor. Hasta pronto."
+ },
+ "padrino_d623516d91dd645c.wav": {
+  "voz": "padrino",
+  "efecto": "phone",
+  "texto": "Como escribió Sun Tzu en El arte de la guerra: Conoce a tu enemigo y conócete a ti mismo, y en cien batallas no correrás peligro."
+ },
+ "nyx_9f0896237e521bc3.wav": {
+  "voz": "nyx",
+  "efecto": "radio",
+  "texto": "Limpio. Así se defiende. Cambio."
+ },
+ "nyx_ac4849abd7f9a609.wav": {
+  "voz": "nyx",
+  "efecto": "radio",
+  "texto": "Sin pistas y sin fallos: eso es nivel profesional. Cambio."
+ },
+ "nyx_7b1d15b768fd26dc.wav": {
+  "voz": "nyx",
+  "efecto": "radio",
+  "texto": "Bien hecho, recluta. El equipo duerme más tranquilo. Cambio."
+ },
+ "nyx_0fbf4cb9ee682933.wav": {
+  "voz": "nyx",
+  "efecto": "radio",
+  "texto": "Bien resuelto. Repasa lo que te costó y repítelo mentalmente. Cambio."
+ },
+ "nyx_0a2ed9e067ce1d1a.wav": {
+  "voz": "nyx",
+  "efecto": "radio",
+  "texto": "Superado. La práctica hace al defensor. Cambio."
+ },
+ "nyx_8c6e7fbee3f147f7.wav": {
+  "voz": "nyx",
+  "efecto": "radio",
+  "texto": "Lo lograste, que es lo que cuenta. Repasa man antes de seguir. Cambio."
+ },
+ "nyx_f6c4cb2d1cacd5b1.wav": {
+  "voz": "nyx",
+  "efecto": "radio",
+  "texto": "Con calma: cada fallo enseña. Vuelve cuando quieras mejorar la nota. Cambio."
+ },
+ "byte_0fcd334a593baef2.wav": {
+  "voz": "byte",
+  "efecto": "radio",
+  "texto": "Directo a la yugular. Me gusta cómo piensas. Cambio."
+ },
+ "byte_5e91f224093ee197.wav": {
+  "voz": "byte",
+  "efecto": "radio",
+  "texto": "Ni una pista, ni un fallo. Así entra un buen operador. Cambio."
+ },
+ "byte_0580bed26df72ad7.wav": {
+  "voz": "byte",
+  "efecto": "radio",
+  "texto": "Limpio y rápido. Ahora imagina cómo lo taparía el defensor. Cambio."
+ },
+ "byte_3aefc8019f70a56d.wav": {
+  "voz": "byte",
+  "efecto": "radio",
+  "texto": "Lo conseguiste. La próxima, con menos ayuda. Cambio."
+ },
+ "byte_ce26ef4c53716c9a.wav": {
+  "voz": "byte",
+  "efecto": "radio",
+  "texto": "Entraste. Pule la técnica y irá más fino. Cambio."
+ },
+ "byte_94ebbb3221f3d5dc.wav": {
+  "voz": "byte",
+  "efecto": "radio",
+  "texto": "Costó, pero entraste. Un atacante paciente siempre gana: repasa man y repite. Cambio."
+ },
+ "byte_05068c04c2f886f0.wav": {
+  "voz": "byte",
+  "efecto": "radio",
+  "texto": "Fallaste, aprendiste. Vuelve a probarlo con otra ruta. Cambio."
+ },
+ "echo_7773cfd97b324b1b.wav": {
+  "voz": "echo",
+  "efecto": "radio",
+  "texto": "Análisis impecable: sin pistas y sin errores. Cambio."
+ },
+ "echo_7e31443673b66403.wav": {
+  "voz": "echo",
+  "efecto": "radio",
+  "texto": "Buen criterio. Las pruebas encajan. Cambio."
+ },
+ "echo_cfa9e3b54d0b4a12.wav": {
+  "voz": "echo",
+  "efecto": "radio",
+  "texto": "Exacto. Esa es la lectura correcta de la evidencia. Cambio."
+ },
+ "echo_3b712cbeeb0ca663.wav": {
+  "voz": "echo",
+  "efecto": "radio",
+  "texto": "Resuelto. Revisa dónde dudaste: ahí está lo que aprender. Cambio."
+ },
+ "echo_e00b1575ff3e52dc.wav": {
+  "voz": "echo",
+  "efecto": "radio",
+  "texto": "Correcto. Con más método irá con menos pistas. Cambio."
+ },
+ "echo_9f4db46156dbd4a6.wav": {
+  "voz": "echo",
+  "efecto": "radio",
+  "texto": "Terminaste, aunque con tropiezos. Relee la evidencia y man de la herramienta. Cambio."
+ },
+ "echo_67c96e42f712c718.wav": {
+  "voz": "echo",
+  "efecto": "radio",
+  "texto": "Los errores también son datos. Revisa qué los causó. Cambio."
+ }
+}

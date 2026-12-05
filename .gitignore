@@ -1,0 +1,10 @@
+claves/
+usuarios/
+registros/
+dist/
+__pycache__/
+*.pyc
+datos/flags.json
+datos/arbitro_data.json
+datos/accesos.json
+audio/voces/el/
